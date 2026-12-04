@@ -84,7 +84,6 @@ Full analysis: [docs/ANALYSIS.md](docs/ANALYSIS.md)
 │   └── dashboard.jpg
 └── docs/
     ├── ANALYSIS.md
-    └── SOCIAL_POSTS.md
 ```
 
 ## How to use
