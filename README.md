@@ -102,4 +102,4 @@ Full analysis: [docs/ANALYSIS.md](docs/ANALYSIS.md)
 
 ## Author
 
-**[Your Name]** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**[Surprise Emmanuel Idowu]** · [LinkedIn](https://www.linkedin.com/in/surpriseidowu/) · [GitHub](https://github.com/surppyk)
